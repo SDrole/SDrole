@@ -38,7 +38,7 @@ A C++17/CUDA project for Kerr ray tracing and relativistic fluid simulation. I�
 [![Last commit](https://img.shields.io/github/last-commit/SDrole/blackholesim?style=flat-square&label=last%20commit&labelColor=161b22&color=2ea043)](https://github.com/SDrole/blackholesim/commits/main)
 
 <!-- latest:start -->
-**Latest:** [`6ac92d4`](https://github.com/SDrole/blackholesim/commit/6ac92d468ce4e3975ecc3e67a8e1d417c9983373) — chore: harden repository before public release
+**Latest:** [`1de890b`](https://github.com/SDrole/blackholesim/commit/1de890b62240679c184c3874e7df5320fd5520bf) — Finishes the English-only pass over the code and the tool strings
 <!-- latest:end -->
 
 ## Languages on GitHub
