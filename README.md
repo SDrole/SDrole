@@ -38,7 +38,7 @@ A C++17/CUDA project for Kerr ray tracing and relativistic fluid simulation. I�
 [![Last commit](https://img.shields.io/github/last-commit/SDrole/blackholesim?style=flat-square&label=last%20commit&labelColor=161b22&color=2ea043)](https://github.com/SDrole/blackholesim/commits/main)
 
 <!-- latest:start -->
-**Latest:** [`1de890b`](https://github.com/SDrole/blackholesim/commit/1de890b62240679c184c3874e7df5320fd5520bf) — Finishes the English-only pass over the code and the tool strings
+**Latest:** [`15c4201`](https://github.com/SDrole/blackholesim/commit/15c4201e22e29d4a8834362d6e2059b37bad5f74) — S7 D10: the body of the divergence field is round-off, the maximum is not
 <!-- latest:end -->
 
 ## Languages on GitHub
